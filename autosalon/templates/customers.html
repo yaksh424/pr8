@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Покупатели</title>
+  </head>
+  <body>
+    <h1>Покупатели</h1>
+    <form method="post">
+      <input name="name" placeholder="Имя" required>
+      <input name="phone" placeholder="Телефон">
+      <button type="submit">Добавить</button>
+    </form>
+    <ul>
+    {% for c in customers %}
+      <li>{{ c.id }} — {{ c.name }} ({{ c.phone }})</li>
+    {% endfor %}
+    </ul>
+    <p><a href="/">Назад</a></p>
+  </body>
+</html>

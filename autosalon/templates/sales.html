@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Продажи</title>
+  </head>
+  <body>
+    <h1>Продажи</h1>
+    <form method="post">
+      <select name="wand_id">
+      {% for w in wands %}
+        <option value="{{ w.id }}">{{ w.wood }} {{ w.core }} ({{ w.length }})</option>
+      {% endfor %}
+      </select>
+      <select name="customer_id">
+      {% for cust in customers %}
+        <option value="{{ cust.id }}">{{ cust.name }}</option>
+      {% endfor %}
+      </select>
+      <input name="price" placeholder="Цена" type="number" step="0.01" required>
+      <button type="submit">Добавить продажу</button>
+    </form>
+    <ul>
+    {% for s in sales %}
+      <li>{{ s.id }} — палочка #{{ s.wand_id }} покупатель #{{ s.customer_id }} — {{ s.price }} галлеонов</li>
+    {% endfor %}
+    </ul>
+    <p><a href="/">Назад</a></p>
+  </body>
+</html>

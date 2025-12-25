@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Project report and methodology (do not push)
+ПЗ№8_Подключение к реляционной базе данных.pdf
+*методик*
+*методика*
+
+# SQLite or DB files
+*.db
+
+# Logs
+*.log

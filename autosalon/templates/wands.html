@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Палочки</title>
+  </head>
+  <body>
+    <h1>Палочки</h1>
+    <form method="post">
+      <input name="wood" placeholder="Дерево" required>
+      <input name="core" placeholder="Сердцевина" required>
+      <input name="length" placeholder="Длина" type="number">
+      <input name="price" placeholder="Цена" type="number" step="0.01" required>
+      <button type="submit">Добавить</button>
+    </form>
+    <ul>
+    {% for w in wands %}
+      <li>{{ w.id }} — {{ w.wood }} {{ w.core }} ({{ w.length }}) - {{ w.price }} галлеонов</li>
+    {% endfor %}
+    </ul>
+    <p><a href="/">Назад</a></p>
+  </body>
+</html>

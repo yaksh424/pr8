@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Интернет-магазин палочек Оливандера — Главная</title>
+  </head>
+  <body>
+    <h1>Интернет-магазин палочек Оливандера</h1>
+    <p><a href="/wands">Палочки</a></p>
+    <p><a href="/customers">Покупатели</a></p>
+    <p><a href="/sales">Продажи</a></p>
+    <h2>Статистика</h2>
+    <ul>
+      <li>Палочек: {{ wands|length }}</li>
+      <li>Покупателей: {{ customers|length }}</li>
+      <li>Продаж: {{ sales|length }}</li>
+    </ul>
+  </body>
+</html>
